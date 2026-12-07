@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms osiris_rex_tag_sampler_reentrancy_blocked
+#print axioms osiris_rex_tag_sampler_underpaid_rejected
+#print axioms osiris_rex_tag_sampler_zero_owner_rejected
+#print axioms osiris_rex_tag_sampler_mint_preserves_cap
+#print axioms osiris_rex_tag_sampler_mint_conserves_supply_diff
+end LeanVerify
